@@ -1,4 +1,6 @@
 
+const API_URL = "/api/reservations";
+
 let editingReservationId = null;
 
 
@@ -47,8 +49,8 @@ async function loadReservationOptions(currentRoomId = null) {
 
     try {
 
-        const guestResponse = await fetch("http://localhost:3000/api/guests");
-        const roomResponse = await fetch("http://localhost:3000/api/rooms");
+        const guestResponse = await fetch("/api/guests");
+        const roomResponse = await fetch("/api/rooms");
 
         if (!guestResponse.ok || !roomResponse.ok) {
             throw new Error("Unable to load guests or rooms");
@@ -111,7 +113,7 @@ async function loadReservations() {
 
     try {
 
-        const response = await fetch("http://localhost:3000/api/reservations");
+        const response = await fetch(API_URL);
 
         if (!response.ok) {
             throw new Error("Unable to retrieve reservations");
@@ -245,9 +247,7 @@ async function editReservation(id) {
 
     try {
 
-        const response = await fetch(
-            `http://localhost:3000/api/reservations/${id}`
-        );
+        const response = await fetch(`${API_URL}/${id}`);
 
         if (!response.ok) {
             throw new Error("Unable to retrieve reservation information");
@@ -347,9 +347,7 @@ async function cancelReservation(id) {
 
         // Retrieve the selected reservation
 
-        const response = await fetch(
-            `http://localhost:3000/api/reservations/${id}`
-        );
+        const response = await fetch(`${API_URL}/${id}`);
 
         if (!response.ok) {
             throw new Error("Unable to retrieve reservation");
@@ -369,25 +367,24 @@ async function cancelReservation(id) {
 
         // Update reservation status to Cancelled
 
-        const updateResponse = await fetch(
-            `http://localhost:3000/api/reservations/${id}`,
-            {
-                method: "PUT",
+        const updateResponse = await fetch(`${API_URL}/${id}`, {
 
-                headers: {
-                    "Content-Type": "application/json"
-                },
+            method: "PUT",
 
-                body: JSON.stringify({
-                    guest: reservation.guest._id,
-                    room: reservation.room._id,
-                    checkIn: reservation.checkIn,
-                    checkOut: reservation.checkOut,
-                    totalAmount: reservation.totalAmount,
-                    status: "Cancelled"
-                })
-            }
-        );
+            headers: {
+                "Content-Type": "application/json"
+            },
+
+            body: JSON.stringify({
+                guest: reservation.guest._id,
+                room: reservation.room._id,
+                checkIn: reservation.checkIn,
+                checkOut: reservation.checkOut,
+                totalAmount: reservation.totalAmount,
+                status: "Cancelled"
+            })
+
+        });
 
         const result = await updateResponse.json();
 
@@ -555,12 +552,12 @@ document.addEventListener("DOMContentLoaded", function () {
                     );
                 }
 
-                let url = "http://localhost:3000/api/reservations";
+                let url = API_URL;
                 let method = "POST";
 
                 if (editingReservationId) {
 
-                    url = `http://localhost:3000/api/reservations/${editingReservationId}`;
+                    url = `${API_URL}/${editingReservationId}`;
                     method = "PUT";
 
                 }

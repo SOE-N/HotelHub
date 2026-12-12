@@ -2,14 +2,17 @@
 // Store the ID of the guest currently being edited
 let editingGuestId = null;
 
+// API base URL
+const API_URL = "/api/guests";
+
 // LOAD GUEST STATISTICS
 
 async function loadGuestStatistics() {
 
     try {
 
-        const guestResponse = await fetch("http://localhost:3000/api/guests");
-        const reservationResponse = await fetch("http://localhost:3000/api/reservations");
+        const guestResponse = await fetch(API_URL);
+        const reservationResponse = await fetch("/api/reservations");
 
         if (!guestResponse.ok || !reservationResponse.ok) {
             throw new Error("Unable to load guest statistics");
@@ -53,13 +56,14 @@ async function loadGuestStatistics() {
 
 }
 
+
 // LOAD GUEST INFORMATION FROM MONGODB
 
 async function loadGuests() {
 
     try {
 
-        const response = await fetch("http://localhost:3000/api/guests");
+        const response = await fetch(API_URL);
 
         if (!response.ok) {
             throw new Error("Unable to retrieve guest information");
@@ -114,7 +118,7 @@ async function loadGuests() {
                 try {
 
                     const response = await fetch(
-                        `http://localhost:3000/api/guests/${guest._id}`
+                        `${API_URL}/${guest._id}`
                     );
 
                     if (!response.ok) {
@@ -174,7 +178,7 @@ async function loadGuests() {
                 try {
 
                     const response = await fetch(
-                        `http://localhost:3000/api/guests/${guest._id}`,
+                        `${API_URL}/${guest._id}`,
                         {
                             method: "DELETE"
                         }
@@ -230,6 +234,7 @@ async function loadGuests() {
     }
 
 }
+
 
 // INITIALISE GUEST MANAGEMENT
 
@@ -294,12 +299,12 @@ document.addEventListener("DOMContentLoaded", function () {
 
                 };
 
-                let url = "http://localhost:3000/api/guests";
+                let url = API_URL;
                 let method = "POST";
 
                 if (editingGuestId) {
 
-                    url = `http://localhost:3000/api/guests/${editingGuestId}`;
+                    url = `${API_URL}/${editingGuestId}`;
                     method = "PUT";
 
                 }

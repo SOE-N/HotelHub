@@ -2,12 +2,15 @@
 // Store the ID of the room currently being edited
 let editingRoomId = null;
 
+// API base URL
+const API_URL = "/api/rooms";
+
 // LOAD ROOM INFORMATION FROM MONGODB
 async function loadRooms() {
 
     try {
 
-        const response = await fetch("http://localhost:3000/api/rooms");
+        const response = await fetch(API_URL);
 
         if (!response.ok) {
             throw new Error("Unable to retrieve room information");
@@ -67,7 +70,7 @@ async function loadRooms() {
                 try {
 
                     const response = await fetch(
-                        `http://localhost:3000/api/rooms/${room._id}`
+                        `${API_URL}/${room._id}`
                     );
 
                     if (!response.ok) {
@@ -134,7 +137,7 @@ async function loadRooms() {
                 try {
 
                     const response = await fetch(
-                        `http://localhost:3000/api/rooms/${room._id}`,
+                        `${API_URL}/${room._id}`,
                         {
                             method: "DELETE"
                         }
@@ -210,6 +213,7 @@ async function loadRooms() {
 
 }
 
+
 // INITIALISE ROOM MANAGEMENT
 document.addEventListener("DOMContentLoaded", function () {
 
@@ -284,12 +288,12 @@ document.addEventListener("DOMContentLoaded", function () {
 
                 };
 
-                let url = "http://localhost:3000/api/rooms";
+                let url = API_URL;
                 let method = "POST";
 
                 if (editingRoomId) {
 
-                    url = `http://localhost:3000/api/rooms/${editingRoomId}`;
+                    url = `${API_URL}/${editingRoomId}`;
                     method = "PUT";
 
                 }

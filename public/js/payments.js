@@ -1,13 +1,18 @@
+
+// API endpoint
+const API_URL = "/api/payments";
+
 // Store the ID of the payment currently being edited
 let editingPaymentId = null;
 
-//  LOAD RESERVATIONS FOR THE PAYMENT FORM
+
+// LOAD RESERVATIONS FOR THE PAYMENT FORM
 
 async function loadPaymentReservationOptions() {
 
     try {
 
-        const response = await fetch("http://localhost:3000/api/reservations");
+        const response = await fetch("/api/reservations");
 
         if (!response.ok) {
             throw new Error("Unable to load reservations");
@@ -48,13 +53,13 @@ async function loadPaymentReservationOptions() {
 }
 
 
-//  LOAD PAYMENTS FROM MONGODB
+// LOAD PAYMENTS FROM MONGODB
 
 async function loadPayments() {
 
     try {
 
-        const response = await fetch("http://localhost:3000/api/payments");
+        const response = await fetch(API_URL);
 
         if (!response.ok) {
             throw new Error("Unable to retrieve payment information");
@@ -153,15 +158,13 @@ async function loadPayments() {
 }
 
 
-//  EDIT AN EXISTING PAYMENT
+// EDIT AN EXISTING PAYMENT
 
 async function editPayment(id) {
 
     try {
 
-        const response = await fetch(
-            `http://localhost:3000/api/payments/${id}`
-        );
+        const response = await fetch(`${API_URL}/${id}`);
 
         if (!response.ok) {
             throw new Error("Unable to retrieve payment information");
@@ -226,12 +229,9 @@ async function deletePayment(id) {
 
     try {
 
-        const response = await fetch(
-            `http://localhost:3000/api/payments/${id}`,
-            {
-                method: "DELETE"
-            }
-        );
+        const response = await fetch(`${API_URL}/${id}`, {
+            method: "DELETE"
+        });
 
         const result = await response.json();
 
@@ -259,9 +259,11 @@ async function deletePayment(id) {
 
 }
 
-// Initialise payment management
+
+// INITIALISE PAYMENT MANAGEMENT
+
 document.addEventListener("DOMContentLoaded", function () {
-    // Payment Management
+
     if (document.getElementById("paymentTable")) {
 
         loadPaymentReservationOptions();
@@ -329,12 +331,12 @@ document.addEventListener("DOMContentLoaded", function () {
 
                 };
 
-                let url = "http://localhost:3000/api/payments";
+                let url = API_URL;
                 let method = "POST";
 
                 if (editingPaymentId) {
 
-                    url = `http://localhost:3000/api/payments/${editingPaymentId}`;
+                    url = `${API_URL}/${editingPaymentId}`;
                     method = "PUT";
 
                 }
@@ -385,4 +387,5 @@ document.addEventListener("DOMContentLoaded", function () {
         });
 
     }
+
 });

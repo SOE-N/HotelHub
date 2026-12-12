@@ -1,3 +1,4 @@
+
 // Dashboard chart variables
 let roomChart = null;
 let reservationChart = null;
@@ -10,9 +11,9 @@ async function loadDashboard() {
     try {
 
         // Retrieve information from MongoDB
-        const roomResponse = await fetch("http://localhost:3000/api/rooms");
-        const paymentResponse = await fetch("http://localhost:3000/api/payments");
-        const reservationResponse = await fetch("http://localhost:3000/api/reservations");
+        const roomResponse = await fetch("/api/rooms");
+        const paymentResponse = await fetch("/api/payments");
+        const reservationResponse = await fetch("/api/reservations");
 
         if (!roomResponse.ok || !paymentResponse.ok || !reservationResponse.ok) {
             throw new Error("Unable to load dashboard information");
@@ -287,11 +288,13 @@ function createPaymentChart(payments) {
 
 
 // Load recent reservations and guests
+
 async function loadRecentTables() {
 
     try {
-        const reservationResponse = await fetch("http://localhost:3000/api/reservations");
-        const guestResponse = await fetch("http://localhost:3000/api/guests");
+
+        const reservationResponse = await fetch("/api/reservations");
+        const guestResponse = await fetch("/api/guests");
 
         if (!reservationResponse.ok || !guestResponse.ok) {
             throw new Error("Unable to load recent information");
@@ -351,16 +354,22 @@ async function loadRecentTables() {
         });
 
     } catch (error) {
+
         console.error("Dashboard Tables Error:", error);
+
     }
 
 }
 
+
 // Initialise dashboard
+
 document.addEventListener("DOMContentLoaded", function () {
+
     // Dashboard
     if (document.getElementById("totalRooms")) {
         loadDashboard();
         loadRecentTables();
     }
+
 });

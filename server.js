@@ -2,6 +2,7 @@
 const express = require("express");
 const mongoose = require("mongoose");
 const cors = require("cors");
+const path = require("path");
 require("dotenv").config();
 
 // Import routes
@@ -23,10 +24,8 @@ app.use("/api/rooms", roomRoutes);
 app.use("/api/reservations", reservationRoutes);
 app.use("/api/payments", paymentRoutes);
 
-// Test route
-app.get("/", (req, res) => {
-    res.send("HotelHub Server is running!");
-});
+// Serve frontend files from public folder
+app.use(express.static(path.join(__dirname, "public")));
 
 // Test room route
 app.get("/test-room", (req, res) => {
@@ -40,7 +39,7 @@ const PORT = process.env.PORT || 3000;
 const dbType = process.env.DB_TYPE || "local";
 
 console.log("Selected database:", dbType);
-console.log("Local URI loaded:", !!process.env.LOCAL_MONGODB_URI);
+console.log("Atlas URI loaded:", !!process.env.ATLAS_MONGODB_URI);
 
 const mongoURI =
     dbType === "atlas"
