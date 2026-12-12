@@ -227,6 +227,7 @@ document.addEventListener("DOMContentLoaded", function () {
         const roomMessage = document.getElementById("roomMessage");
         const saveRoomButton = document.getElementById("saveRoomButton");
 
+        
         // Show the form for adding a new room
         addRoomButton.addEventListener("click", function () {
 

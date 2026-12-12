@@ -35,6 +35,7 @@
 
         <!-- Room Statistics -->
         <section class="dashboard-cards">
+
             <div class="card">
                 <h3>Total Rooms</h3>
                 <p id="totalRoomCount">0</p>
@@ -54,6 +55,7 @@
                 <h3>Maintenance</h3>
                 <p id="maintenanceRoomCount">0</p>
             </div>
+
         </section>
 
         <!-- Room Records -->
@@ -62,7 +64,9 @@
             <div class="page-heading">
                 <h2>Room Records</h2>
 
-                <button type="button" class="primary-button" id="addRoomButton">
+                <button type="button"
+                    class="primary-button"
+                    id="addRoomButton">
                     + Add Room
                 </button>
             </div>
@@ -115,12 +119,13 @@
                 <button
                     type="submit"
                     class="primary-button"
-                    id="saveRoomButton"
-                >
+                    id="saveRoomButton">
                     Save Room
                 </button>
 
-                <button type="button" id="cancelRoomButton">
+                <button
+                    type="button"
+                    id="cancelRoomButton">
                     Cancel
                 </button>
 
@@ -130,6 +135,7 @@
 
             <!-- Room Table -->
             <div class="table-container">
+
                 <table>
                     <thead>
                         <tr>
@@ -146,9 +152,11 @@
                         <!-- Room records will be loaded from MongoDB -->
                     </tbody>
                 </table>
+
             </div>
 
         </section>
+
     </main>
 
     <script src="../js/rooms.js"></script>

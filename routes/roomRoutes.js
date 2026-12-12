@@ -21,6 +21,7 @@ router.get("/", async (req, res) => {
     }
 });
 
+
 // GET: Retrieve one room by MongoDB ID
 router.get("/:id", async (req, res) => {
     try {

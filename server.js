@@ -32,15 +32,16 @@ app.get("/test-room", (req, res) => {
     res.send("Room route is working!");
 });
 
-// MongoDB connection
+// Server configuration
 const PORT = process.env.PORT || 3000;
 
 // Select database
-const dbType = process.env.DB_TYPE || "local";
+const dbType = process.env.DB_MODE || "local";
 
 console.log("Selected database:", dbType);
 console.log("Atlas URI loaded:", !!process.env.ATLAS_MONGODB_URI);
 
+// Select MongoDB connection string
 const mongoURI =
     dbType === "atlas"
         ? process.env.ATLAS_MONGODB_URI
@@ -61,6 +62,7 @@ mongoose.connect(mongoURI, {
     .then(() => {
         console.log(`MongoDB (${dbType}) connected successfully!`);
 
+        // Start Express server only after successful database connection
         app.listen(PORT, () => {
             console.log(`HotelHub server running on http://localhost:${PORT}`);
         });
