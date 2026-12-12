@@ -1,0 +1,43 @@
+
+[
+    {
+        "guestId": "G001",
+        "firstName": "John",
+        "lastName": "Smith",
+        "email": "john@email.com",
+        "phone": "+353851234567",
+        "address": "Dublin, Ireland"
+    },
+    {
+        "guestId": "G002",
+        "firstName": "Emma",
+        "lastName": "Wilson",
+        "email": "emma@email.com",
+        "phone": "+353861234567",
+        "address": "Cork, Ireland"
+    },
+    {
+        "guestId": "G003",
+        "firstName": "David",
+        "lastName": "Brown",
+        "email": "david@email.com",
+        "phone": "+353871234567",
+        "address": "Galway, Ireland"
+    },
+    {
+        "guestId": "G004",
+        "firstName": "Sophia",
+        "lastName": "Taylor",
+        "email": "sophia@example.com",
+        "phone": "+353891234567",
+        "address": "Limerick, Ireland"
+    },
+    {
+        "guestId": "G005",
+        "firstName": "Michael",
+        "lastName": "Johnson",
+        "email": "michael@example.com",
+        "phone": "+353831234567",
+        "address": "Waterford, Ireland"
+    }
+]

@@ -1,0 +1,702 @@
+[
+    {
+        "roomNumber": "101",
+        "roomType": "Single",
+        "pricePerNight": 80,
+        "capacity": 1,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "102",
+        "roomType": "Double",
+        "pricePerNight": 120,
+        "capacity": 2,
+        "status": "Occupied"
+    },
+    {
+        "roomNumber": "103",
+        "roomType": "Suite",
+        "pricePerNight": 200,
+        "capacity": 3,
+        "status": "Maintenance"
+    },
+    {
+        "roomNumber": "104",
+        "roomType": "Double",
+        "pricePerNight": 120,
+        "capacity": 2,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "105",
+        "roomType": "Deluxe",
+        "pricePerNight": 180,
+        "capacity": 3,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "106",
+        "roomType": "Single",
+        "pricePerNight": 80,
+        "capacity": 1,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "107",
+        "roomType": "Single",
+        "pricePerNight": 80,
+        "capacity": 1,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "108",
+        "roomType": "Single",
+        "pricePerNight": 80,
+        "capacity": 1,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "109",
+        "roomType": "Single",
+        "pricePerNight": 80,
+        "capacity": 1,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "110",
+        "roomType": "Single",
+        "pricePerNight": 80,
+        "capacity": 1,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "111",
+        "roomType": "Single",
+        "pricePerNight": 80,
+        "capacity": 1,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "112",
+        "roomType": "Single",
+        "pricePerNight": 80,
+        "capacity": 1,
+        "status": "Occupied"
+    },
+    {
+        "roomNumber": "113",
+        "roomType": "Single",
+        "pricePerNight": 80,
+        "capacity": 1,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "114",
+        "roomType": "Single",
+        "pricePerNight": 80,
+        "capacity": 1,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "115",
+        "roomType": "Single",
+        "pricePerNight": 80,
+        "capacity": 1,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "116",
+        "roomType": "Single",
+        "pricePerNight": 80,
+        "capacity": 1,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "117",
+        "roomType": "Single",
+        "pricePerNight": 80,
+        "capacity": 1,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "118",
+        "roomType": "Single",
+        "pricePerNight": 80,
+        "capacity": 1,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "119",
+        "roomType": "Single",
+        "pricePerNight": 80,
+        "capacity": 1,
+        "status": "Maintenance"
+    },
+    {
+        "roomNumber": "120",
+        "roomType": "Single",
+        "pricePerNight": 80,
+        "capacity": 1,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "121",
+        "roomType": "Single",
+        "pricePerNight": 80,
+        "capacity": 1,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "122",
+        "roomType": "Single",
+        "pricePerNight": 80,
+        "capacity": 1,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "123",
+        "roomType": "Single",
+        "pricePerNight": 80,
+        "capacity": 1,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "124",
+        "roomType": "Single",
+        "pricePerNight": 80,
+        "capacity": 1,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "125",
+        "roomType": "Single",
+        "pricePerNight": 80,
+        "capacity": 1,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "126",
+        "roomType": "Single",
+        "pricePerNight": 80,
+        "capacity": 1,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "127",
+        "roomType": "Single",
+        "pricePerNight": 80,
+        "capacity": 1,
+        "status": "Occupied"
+    },
+    {
+        "roomNumber": "128",
+        "roomType": "Single",
+        "pricePerNight": 80,
+        "capacity": 1,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "129",
+        "roomType": "Single",
+        "pricePerNight": 80,
+        "capacity": 1,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "130",
+        "roomType": "Double",
+        "pricePerNight": 120,
+        "capacity": 2,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "131",
+        "roomType": "Double",
+        "pricePerNight": 120,
+        "capacity": 2,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "132",
+        "roomType": "Double",
+        "pricePerNight": 120,
+        "capacity": 2,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "133",
+        "roomType": "Double",
+        "pricePerNight": 120,
+        "capacity": 2,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "134",
+        "roomType": "Double",
+        "pricePerNight": 120,
+        "capacity": 2,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "135",
+        "roomType": "Double",
+        "pricePerNight": 120,
+        "capacity": 2,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "136",
+        "roomType": "Double",
+        "pricePerNight": 120,
+        "capacity": 2,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "137",
+        "roomType": "Double",
+        "pricePerNight": 120,
+        "capacity": 2,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "138",
+        "roomType": "Double",
+        "pricePerNight": 120,
+        "capacity": 2,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "139",
+        "roomType": "Double",
+        "pricePerNight": 120,
+        "capacity": 2,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "140",
+        "roomType": "Double",
+        "pricePerNight": 120,
+        "capacity": 2,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "141",
+        "roomType": "Double",
+        "pricePerNight": 120,
+        "capacity": 2,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "142",
+        "roomType": "Double",
+        "pricePerNight": 120,
+        "capacity": 2,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "143",
+        "roomType": "Double",
+        "pricePerNight": 120,
+        "capacity": 2,
+        "status": "Occupied"
+    },
+    {
+        "roomNumber": "144",
+        "roomType": "Double",
+        "pricePerNight": 120,
+        "capacity": 2,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "145",
+        "roomType": "Double",
+        "pricePerNight": 120,
+        "capacity": 2,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "146",
+        "roomType": "Double",
+        "pricePerNight": 120,
+        "capacity": 2,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "147",
+        "roomType": "Double",
+        "pricePerNight": 120,
+        "capacity": 2,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "148",
+        "roomType": "Double",
+        "pricePerNight": 120,
+        "capacity": 2,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "149",
+        "roomType": "Double",
+        "pricePerNight": 120,
+        "capacity": 2,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "150",
+        "roomType": "Double",
+        "pricePerNight": 120,
+        "capacity": 2,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "151",
+        "roomType": "Double",
+        "pricePerNight": 120,
+        "capacity": 2,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "152",
+        "roomType": "Double",
+        "pricePerNight": 120,
+        "capacity": 2,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "153",
+        "roomType": "Deluxe",
+        "pricePerNight": 180,
+        "capacity": 3,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "154",
+        "roomType": "Deluxe",
+        "pricePerNight": 180,
+        "capacity": 3,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "155",
+        "roomType": "Deluxe",
+        "pricePerNight": 180,
+        "capacity": 3,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "156",
+        "roomType": "Deluxe",
+        "pricePerNight": 180,
+        "capacity": 3,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "157",
+        "roomType": "Deluxe",
+        "pricePerNight": 180,
+        "capacity": 3,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "158",
+        "roomType": "Deluxe",
+        "pricePerNight": 180,
+        "capacity": 3,
+        "status": "Occupied"
+    },
+    {
+        "roomNumber": "159",
+        "roomType": "Deluxe",
+        "pricePerNight": 180,
+        "capacity": 3,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "160",
+        "roomType": "Deluxe",
+        "pricePerNight": 180,
+        "capacity": 3,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "161",
+        "roomType": "Deluxe",
+        "pricePerNight": 180,
+        "capacity": 3,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "162",
+        "roomType": "Deluxe",
+        "pricePerNight": 180,
+        "capacity": 3,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "163",
+        "roomType": "Deluxe",
+        "pricePerNight": 180,
+        "capacity": 3,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "164",
+        "roomType": "Deluxe",
+        "pricePerNight": 180,
+        "capacity": 3,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "165",
+        "roomType": "Deluxe",
+        "pricePerNight": 180,
+        "capacity": 3,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "166",
+        "roomType": "Deluxe",
+        "pricePerNight": 180,
+        "capacity": 3,
+        "status": "Maintenance"
+    },
+    {
+        "roomNumber": "167",
+        "roomType": "Deluxe",
+        "pricePerNight": 180,
+        "capacity": 3,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "168",
+        "roomType": "Deluxe",
+        "pricePerNight": 180,
+        "capacity": 3,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "169",
+        "roomType": "Deluxe",
+        "pricePerNight": 180,
+        "capacity": 3,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "170",
+        "roomType": "Deluxe",
+        "pricePerNight": 180,
+        "capacity": 3,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "171",
+        "roomType": "Deluxe",
+        "pricePerNight": 180,
+        "capacity": 3,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "172",
+        "roomType": "Deluxe",
+        "pricePerNight": 180,
+        "capacity": 3,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "173",
+        "roomType": "Deluxe",
+        "pricePerNight": 180,
+        "capacity": 3,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "174",
+        "roomType": "Deluxe",
+        "pricePerNight": 180,
+        "capacity": 3,
+        "status": "Occupied"
+    },
+    {
+        "roomNumber": "175",
+        "roomType": "Deluxe",
+        "pricePerNight": 180,
+        "capacity": 3,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "176",
+        "roomType": "Deluxe",
+        "pricePerNight": 180,
+        "capacity": 3,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "177",
+        "roomType": "Suite",
+        "pricePerNight": 200,
+        "capacity": 3,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "178",
+        "roomType": "Suite",
+        "pricePerNight": 200,
+        "capacity": 3,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "179",
+        "roomType": "Suite",
+        "pricePerNight": 200,
+        "capacity": 3,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "180",
+        "roomType": "Suite",
+        "pricePerNight": 200,
+        "capacity": 3,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "181",
+        "roomType": "Suite",
+        "pricePerNight": 200,
+        "capacity": 3,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "182",
+        "roomType": "Suite",
+        "pricePerNight": 200,
+        "capacity": 3,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "183",
+        "roomType": "Suite",
+        "pricePerNight": 200,
+        "capacity": 3,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "184",
+        "roomType": "Suite",
+        "pricePerNight": 200,
+        "capacity": 3,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "185",
+        "roomType": "Suite",
+        "pricePerNight": 200,
+        "capacity": 3,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "186",
+        "roomType": "Suite",
+        "pricePerNight": 200,
+        "capacity": 3,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "187",
+        "roomType": "Suite",
+        "pricePerNight": 200,
+        "capacity": 3,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "188",
+        "roomType": "Suite",
+        "pricePerNight": 200,
+        "capacity": 3,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "189",
+        "roomType": "Suite",
+        "pricePerNight": 200,
+        "capacity": 3,
+        "status": "Occupied"
+    },
+    {
+        "roomNumber": "190",
+        "roomType": "Suite",
+        "pricePerNight": 200,
+        "capacity": 3,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "191",
+        "roomType": "Suite",
+        "pricePerNight": 200,
+        "capacity": 3,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "192",
+        "roomType": "Suite",
+        "pricePerNight": 200,
+        "capacity": 3,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "193",
+        "roomType": "Suite",
+        "pricePerNight": 200,
+        "capacity": 3,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "194",
+        "roomType": "Suite",
+        "pricePerNight": 200,
+        "capacity": 3,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "195",
+        "roomType": "Suite",
+        "pricePerNight": 200,
+        "capacity": 3,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "196",
+        "roomType": "Suite",
+        "pricePerNight": 200,
+        "capacity": 3,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "197",
+        "roomType": "Suite",
+        "pricePerNight": 200,
+        "capacity": 3,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "198",
+        "roomType": "Suite",
+        "pricePerNight": 200,
+        "capacity": 3,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "199",
+        "roomType": "Suite",
+        "pricePerNight": 200,
+        "capacity": 3,
+        "status": "Available"
+    },
+    {
+        "roomNumber": "200",
+        "roomType": "Suite",
+        "pricePerNight": 200,
+        "capacity": 3,
+        "status": "Available"
+    }
+]

@@ -1,0 +1,44 @@
+
+[
+    {
+        "paymentId": "P001",
+        "bookingId": "B001",
+        "amount": 360,
+        "paymentMethod": "Credit Card",
+        "paymentDate": "2026-12-09",
+        "status": "Paid"
+    },
+    {
+        "paymentId": "P002",
+        "bookingId": "B002",
+        "amount": 240,
+        "paymentMethod": "Cash",
+        "paymentDate": "2026-12-09",
+        "status": "Pending"
+    },
+    {
+        "paymentId": "P003",
+        "bookingId": "B003",
+        "amount": 100,
+        "paymentMethod": "Debit Card",
+        "paymentDate": "2026-12-09",
+        "status": "Partially Paid"
+    },
+    {
+        "paymentId": "P004",
+        "bookingId": "B004",
+        "amount": 360,
+        "paymentMethod": "Debit Card",
+        "paymentDate": "2026-12-09",
+        "status": "Paid"
+    },
+    {
+        "paymentId": "P005",
+        "bookingId": "B005",
+        "amount": 200,
+        "paymentMethod": "Credit Card",
+        "paymentDate": "2026-12-09",
+        "status": "Partially Paid"
+    }
+
+]

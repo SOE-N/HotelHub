@@ -1,0 +1,171 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="HotelHub hotel management dashboard">
+    <title>HotelHub</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Load Chart.js library -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <h2>HotelHub</h2>
+        </div>
+
+        <nav class="navigation">
+
+            <a href="index.html" class="active">Dashboard</a>
+
+            <a href="pages/guests.html">Guests</a>
+
+            <a href="pages/rooms.html">Rooms</a>
+
+            <a href="pages/reservations-payments.html">
+                Reservations &amp; Payments
+            </a>
+
+        </nav>
+
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Dashboard Header -->
+        <header class="topbar">
+
+            <div>
+                <h1>Dashboard</h1>
+                <p>Welcome to HotelHub Management System</p>
+            </div>
+
+        </header>
+
+        <!-- Dashboard Statistics -->
+        <section class="dashboard-cards">
+
+            <div class="card">
+                <h3>Total Rooms</h3>
+                <p id="totalRooms">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Occupied Rooms</h3>
+                <p id="occupiedRooms">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Available Rooms</h3>
+                <p id="availableRooms">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Revenue</h3>
+                <p id="totalRevenue">€0</p>
+            </div>
+
+        </section>
+
+        <!-- Dashboard Charts -->
+        <section class="dashboard-charts">
+
+            <!-- Room Availability Chart -->
+            <div class="chart-card">
+                <h2>Room Availability</h2>
+
+                <div class="chart-container">
+                    <canvas id="roomChart"></canvas>
+                </div>
+            </div>
+
+            <!-- Reservation Status Chart -->
+            <div class="chart-card">
+                <h2>Reservation Status</h2>
+
+                <div class="chart-container">
+                    <canvas id="reservationChart"></canvas>
+                </div>
+            </div>
+
+            <!-- Payment Methods Chart -->
+            <div class="chart-card">
+                <h2>Payment Methods</h2>
+
+                <div class="chart-container">
+                    <canvas id="paymentChart"></canvas>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Recent Reservations -->
+        <section class="content-section">
+
+            <h2>Recent Reservations</h2>
+
+            <div class="table-container">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Booking ID</th>
+                            <th>Guest Name</th>
+                            <th>Room Number</th>
+                            <th>Check-in</th>
+                            <th>Check-out</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="reservationTable">
+                        <!-- Reservation information will be loaded here -->
+                    </tbody>
+                </table>
+
+            </div>
+
+        </section>
+
+        <!-- Recent Guests -->
+        <section class="content-section">
+
+            <h2>Recent Guests</h2>
+
+            <div class="table-container">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Guest ID</th>
+                            <th>Guest Name</th>
+                            <th>Email</th>
+                            <th>Phone Number</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="guestTable">
+                        <!-- Guest information will be loaded here -->
+                    </tbody>
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Dashboard JavaScript -->
+    <script src="js/dashboard.js"></script>
+
+</body>
+</html>

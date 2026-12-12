@@ -1,0 +1,159 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="HotelHub guest management">
+    <title>HotelHub | Guests</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <h2>HotelHub</h2>
+        </div>
+
+        <nav class="navigation">
+            <a href="../index.html">Dashboard</a>
+            <a href="guests.html" class="active">Guests</a>
+            <a href="rooms.html">Rooms</a>
+            <a href="reservations-payments.html">Reservations &amp; Payments</a>
+        </nav>
+
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Guest Management Header -->
+        <header class="topbar">
+            <div>
+                <h1>Guest Management</h1>
+                <p>Manage hotel guest information and records</p>
+            </div>
+        </header>
+
+        <!-- Guest Statistics -->
+        <section class="dashboard-cards">
+
+            <div class="card">
+                <h3>Total Guests</h3>
+                <p id="totalGuests">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Confirmed Reservations</h3>
+                <p id="confirmedReservations">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Pending Reservations</h3>
+                <p id="pendingReservations">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Cancelled Reservations</h3>
+                <p id="cancelledReservations">0</p>
+            </div>
+
+        </section>
+
+        <!-- Guest Records -->
+        <section class="content-section">
+
+            <div class="page-heading">
+                <h2>Guest Records</h2>
+
+                <button type="button" class="primary-button" id="addGuestButton">
+                    + Add Guest
+                </button>
+            </div>
+
+            <!-- Add Guest Form -->
+            <form id="guestForm" style="display: none;">
+
+                <h3 id="guestFormTitle">Add New Guest</h3>
+
+                <input
+                    type="text"
+                    id="firstName"
+                    placeholder="First Name"
+                    required
+                >
+
+                <input
+                    type="text"
+                    id="lastName"
+                    placeholder="Last Name"
+                    required
+                >
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Email Address"
+                    required
+                >
+
+                <input
+                    type="text"
+                    id="phone"
+                    placeholder="Phone Number"
+                    required
+                >
+
+                <input
+                    type="text"
+                    id="address"
+                    placeholder="Address"
+                    required
+                >
+
+                <button type="submit" class="primary-button" id="saveGuestButton">
+                    Save Guest
+                </button>
+
+                <button type="button" id="cancelGuestButton">
+                    Cancel
+                </button>
+
+            </form>
+
+            <p id="guestMessage"></p>
+
+            <!-- Guest Table -->
+            <div class="table-container">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Guest ID</th>
+                            <th>First Name</th>
+                            <th>Last Name</th>
+                            <th>Email</th>
+                            <th>Phone Number</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="guestTable">
+                        <!-- Guest records will be loaded from MongoDB -->
+                    </tbody>
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Guest Management JavaScript -->
+    <script src="../js/guests.js"></script>
+
+</body>
+</html>

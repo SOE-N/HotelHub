@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HotelHub | Rooms</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+        <div class="logo">
+            <h2>HotelHub</h2>
+        </div>
+
+        <nav class="navigation">
+            <a href="../index.html">Dashboard</a>
+            <a href="guests.html">Guests</a>
+            <a href="rooms.html" class="active">Rooms</a>
+            <a href="reservations-payments.html">Reservations & Payments</a>
+        </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h1>Room Management</h1>
+                <p>Manage hotel rooms, prices and availability</p>
+            </div>
+        </header>
+
+        <!-- Room Statistics -->
+        <section class="dashboard-cards">
+            <div class="card">
+                <h3>Total Rooms</h3>
+                <p id="totalRoomCount">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Available Rooms</h3>
+                <p id="availableRoomCount">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Occupied Rooms</h3>
+                <p id="occupiedRoomCount">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Maintenance</h3>
+                <p id="maintenanceRoomCount">0</p>
+            </div>
+        </section>
+
+        <!-- Room Records -->
+        <section class="content-section">
+
+            <div class="page-heading">
+                <h2>Room Records</h2>
+
+                <button type="button" class="primary-button" id="addRoomButton">
+                    + Add Room
+                </button>
+            </div>
+
+            <!-- Add / Edit Room Form -->
+            <form id="roomForm" style="display: none;">
+
+                <h3 id="roomFormTitle">Add New Room</h3>
+
+                <input
+                    type="number"
+                    id="roomNumber"
+                    placeholder="Room Number"
+                    min="1"
+                    required
+                >
+
+                <select id="roomType" required>
+                    <option value="">Select Room Type</option>
+                    <option value="Single">Single</option>
+                    <option value="Double">Double</option>
+                    <option value="Suite">Suite</option>
+                    <option value="Deluxe">Deluxe</option>
+                </select>
+
+                <input
+                    type="number"
+                    id="pricePerNight"
+                    placeholder="Price Per Night (€)"
+                    min="0"
+                    step="0.01"
+                    required
+                >
+
+                <input
+                    type="number"
+                    id="capacity"
+                    placeholder="Room Capacity"
+                    min="1"
+                    required
+                >
+
+                <select id="roomStatus" required>
+                    <option value="">Select Room Status</option>
+                    <option value="Available">Available</option>
+                    <option value="Occupied">Occupied</option>
+                    <option value="Maintenance">Maintenance</option>
+                </select>
+
+                <button
+                    type="submit"
+                    class="primary-button"
+                    id="saveRoomButton"
+                >
+                    Save Room
+                </button>
+
+                <button type="button" id="cancelRoomButton">
+                    Cancel
+                </button>
+
+            </form>
+
+            <p id="roomMessage"></p>
+
+            <!-- Room Table -->
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Room Number</th>
+                            <th>Room Type</th>
+                            <th>Price / Night</th>
+                            <th>Capacity</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="roomTable">
+                        <!-- Room records will be loaded from MongoDB -->
+                    </tbody>
+                </table>
+            </div>
+
+        </section>
+    </main>
+
+    <script src="../js/rooms.js"></script>
+
+</body>
+</html>

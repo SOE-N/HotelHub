@@ -1,0 +1,49 @@
+
+[
+    {
+        "bookingId": "B001",
+        "guestId": "G001",
+        "roomNumber": "102",
+        "checkIn": "2026-12-10",
+        "checkOut": "2026-12-13",
+        "totalAmount": 360,
+        "status": "Confirmed"
+    },
+    {
+        "bookingId": "B002",
+        "guestId": "G002",
+        "roomNumber": "101",
+        "checkIn": "2026-12-12",
+        "checkOut": "2026-12-15",
+        "totalAmount": 240,
+        "status": "Pending"
+    },
+    {
+        "bookingId": "B003",
+        "guestId": "G003",
+        "roomNumber": "101",
+        "checkIn": "2026-12-16",
+        "checkOut": "2026-12-19",
+        "totalAmount": 240,
+        "status": "Confirmed"
+    },
+    {
+        "bookingId": "B004",
+        "guestId": "G004",
+        "roomNumber": "104",
+        "checkIn": "2026-12-20",
+        "checkOut": "2026-12-23",
+        "totalAmount": 360,
+        "status": "Confirmed"
+    },
+    {
+        "bookingId": "B005",
+        "guestId": "G005",
+        "roomNumber": "105",
+        "checkIn": "2026-12-21",
+        "checkOut": "2026-12-24",
+        "totalAmount": 540,
+        "status": "Confirmed"
+    }
+
+]
